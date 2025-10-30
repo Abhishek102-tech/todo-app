@@ -1,0 +1,9 @@
+.App{
+  display: flex;
+  flex-direction: row;
+}
+#taskName{
+  padding: 1vh;
+  font-size: 1.5rem;
+  margin: 1vh;
+}

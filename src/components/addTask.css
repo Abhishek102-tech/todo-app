@@ -1,0 +1,32 @@
+.heading {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+.task-input {
+    border: 2px solid #ccc;
+    padding: 5px;
+    border-radius: 5px;
+    margin: 5px 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+.add-button {
+    background-color: rgba(0,255,0,0.4);
+    color: green;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.add-button:hover {
+    color: black;
+    
+    background-color: rgba(0,255,0,0.5);
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+}
